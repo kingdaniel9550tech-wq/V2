@@ -1,0 +1,9 @@
+{
+  "name": "kingbot-https-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Passes https://your-domain/* through to the KINGBOT website + Paystack webhook",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
