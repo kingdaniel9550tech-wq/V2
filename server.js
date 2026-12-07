@@ -8,7 +8,7 @@ const https = require("https");
 
 const TARGET = process.env.TARGET;
 if (!TARGET || !/^https?:\/\//i.test(TARGET)) {
-  console.error("Set TARGET to the bot's address, e.g. TARGET=http://195.123.189.241:25943");
+  console.error("Set TARGET to the bot's address, e.g. TARGET=http://78.154.103.6:17254");
   process.exit(1);
 }
 const target = new URL(TARGET);
